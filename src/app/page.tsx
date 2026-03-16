@@ -43,7 +43,7 @@ export default function LandingPage() {
         <HeroBillboard
           title="Yernvoxy: The Future of Footwear"
           description="Experience next-generation sneaker technology. Bold innovation meets refined aesthetics in every step. Engineered for performance, designed for the future."
-          background="sparkles-gradient"
+          background={{ variant: "sparkles-gradient" }}
           tag="Innovation"
           tagIcon={Zap}
           tagAnimation="slide-up"
